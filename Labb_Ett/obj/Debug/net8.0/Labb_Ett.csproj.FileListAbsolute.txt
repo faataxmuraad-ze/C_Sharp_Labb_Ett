@@ -1,0 +1,14 @@
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\bin\Debug\net8.0\Labb_Ett.exe
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\bin\Debug\net8.0\Labb_Ett.deps.json
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\bin\Debug\net8.0\Labb_Ett.runtimeconfig.json
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\bin\Debug\net8.0\Labb_Ett.dll
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\bin\Debug\net8.0\Labb_Ett.pdb
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\obj\Debug\net8.0\Labb_Ett.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\obj\Debug\net8.0\Labb_Ett.AssemblyInfoInputs.cache
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\obj\Debug\net8.0\Labb_Ett.AssemblyInfo.cs
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\obj\Debug\net8.0\Labb_Ett.csproj.CoreCompileInputs.cache
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\obj\Debug\net8.0\Labb_Ett.dll
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\obj\Debug\net8.0\refint\Labb_Ett.dll
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\obj\Debug\net8.0\Labb_Ett.pdb
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\obj\Debug\net8.0\Labb_Ett.genruntimeconfig.cache
+C:\Users\faata\source\repos\Labb_Ett\Labb_Ett\obj\Debug\net8.0\ref\Labb_Ett.dll
